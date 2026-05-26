@@ -1,5 +1,5 @@
 {
-  "name": "omnea-interview-kata",
+  "name": "interview-kata",
   "version": "0.0.0",
   "description": "",
   "main": "index.js",
@@ -8,14 +8,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/omnea-digital/interview-kata.git"
+    "url": "git+https://github.com/Adam-Dowsett/interview-kata.git"
   },
-  "author": "omnea",
+  "author": "Adam Dowsett",
   "license": "UNLICENSED",
   "bugs": {
-    "url": "https://github.com/omnea-digital/interview-kata/issues"
+    "url": "https://github.com/Adam-Dowsett/interview-kata/issues"
   },
-  "homepage": "https://github.com/omnea-digital/interview-kata#readme",
+  "homepage": "https://github.com/Adam-Dowsett/interview-kata#readme",
   "dependencies": {
     "@swc/core": "^1.3.6",
     "@swc/jest": "^0.2.23",
